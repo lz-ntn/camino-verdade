@@ -1,0 +1,235 @@
+@import url('https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&family=Playpen+Sans:wght@100..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --primary-color: #2e7d32;
+    --secondary-color: #1b5e20;
+    --accent-color: #4caf50;
+    --text-color: #212121;
+    --bg-light: #f5f5f5;
+    --bg-dark: #1a1a1a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.7;
+    color: var(--text-color);
+}
+
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: var(--primary-color);
+    color: white;
+    padding: 8px;
+    z-index: 100;
+    transition: top 0.3s;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+header {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    padding: 2rem;
+    color: white;
+    text-align: center;
+}
+
+.logoContainer {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.titulo h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Seção Hero */
+#hero {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-bottom: 1px solid #dee2e6;
+}
+
+.hero-icon {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Cards */
+.card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card-header {
+    border-radius: 12px 12px 0 0 !important;
+}
+
+.card-body h4 {
+    color: var(--secondary-color);
+}
+
+/* Seções */
+section {
+    padding: 4rem 0;
+}
+
+h2 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+h3 {
+    color: var(--secondary-color);
+    margin-top: 1rem;
+    font-weight: 500;
+}
+
+h4, h5 {
+    font-weight: 500;
+}
+
+/* Listas */
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul li {
+    padding: 0.5rem 0;
+}
+
+/* Botões */
+.btn-success {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-success:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.btn-outline-success {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-outline-success:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: white;
+}
+
+/* Footer */
+footer {
+    margin-top: 2rem;
+}
+
+footer a:hover {
+    opacity: 0.8;
+}
+
+/* Ícones */
+.bi, .fa-solid, .fa-brands {
+    transition: transform 0.2s;
+}
+
+.card:hover .bi,
+.card:hover .fa-solid,
+.card:hover .fa-brands {
+    transform: scale(1.1);
+}
+
+/* Seção de destaque */
+#destaques .card {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#destaques .card:hover {
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Seção de caminho */
+#comecar h5 {
+    color: var(--secondary-color);
+    margin-bottom: 0.5rem;
+}
+
+/* Media directory */
+.media-directory {
+    padding: 2rem;
+    background: var(--bg-light);
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .titulo h1 {
+        font-size: 1.8rem;
+    }
+
+    .logoContainer {
+        font-size: 1.5rem;
+    }
+
+    .display-5 {
+        font-size: 2rem;
+    }
+
+    section {
+        padding: 3rem 0;
+    }
+
+    .hero-icon {
+        display: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-body {
+        padding: 1.25rem;
+    }
+
+    .btn-lg {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+    }
+}
